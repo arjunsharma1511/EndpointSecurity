@@ -1,0 +1,107 @@
+DAYDESK | ENDPOINT SECURITY LAB
+Student walkthrough
+
+You are the workplace IT technician for Alex, a customer adviser. Alex uses
+a company laptop for records, meetings and email. Your job is to keep that
+laptop useful, investigate its alerts and hand it back with proof that the
+important work still succeeds. All device actions happen inside this lab.
+
+START THE SHIFT
+1. Open index.html in a modern browser, or open your instructor's lab link.
+2. Choose Open the first work order. On a return visit choose Resume my shift.
+3. Read How it works, then Everyday example and Your task. Each new task
+   has its own explanation before its controls open.
+4. Watch the three frames in the device window. Use the left and right
+   buttons to inspect one frame at a time. Play example runs the sequence.
+   Pause motion switches off motion across the lab. Every frame has a
+   caption. Expand gives the device window more room.
+5. Choose Open task. Read the Device record inside the application.
+   On a phone, scroll from the briefing down to the record and controls.
+6. Perform the requested task, then choose File result. Read the receipt.
+   If the check asks you to revise something, open Give me a hint and
+   return to the specific field it names. You can retry freely.
+7. Next task opens another briefing. After the third task choose Next
+   work order. Work queue lets you revisit signed work.
+
+HOW THE CONTROLS WORK
+Select a record: click one row. Click a different one to change your choice.
+Pin two records: click two rows; click a selected row again to release it.
+Build the timeline: click events in time order. Numbers show your sequence.
+Remove a numbered event by clicking it again, then put it back in order.
+Fill fields: click each dropdown and choose a value from the source record.
+Short number: type only the number. The field supplies the unit.
+Device actions: click an action and read the receipt it produces. The
+console explains which prerequisite is missing if a later action is tried
+early. Collect every required result, then file. A failed pilot test can
+be the correct finding. Watch example replays the lesson.
+Record inspector: click a record to read its details. When satisfied,
+choose Pin this evidence or Attach selected parent before filing. Opening
+a record and attaching it to a case are separate steps.
+
+01 | FIND ALEX'S LAPTOP
+Open the help ticket. Match the complete asset tag, including its prefix.
+Next, use the Assigned user and Maintainer fields to route the ticket.
+Read the role card and pin the tools Alex actually uses. Matching a name
+alone could lead you to a returned loan laptop or to Alex's phone.
+
+02 | CHECK THE PROTECTION LAYERS
+Compare the running status with the recognition-data age and the company's
+target. In the refresh task click Request refresh and read the queue status.
+Collect the device receipt and see whether the device itself confirms new
+data. In the heartbeat task measure the gap using the two device timestamps.
+
+03 | READ THE ANTIVIRUS RECEIPT
+Open the recognition, action request and vault records. Look for a final
+result on item A31. Pin the record that proves the move completed. Use
+the execution field to tell whether this item ran. The last task uses an
+archive example on a different device, so read its timestamps separately.
+
+04 | FOLLOW THE PROCESS TRAIL
+Select Preview Helper. PID means process ID. Read its parent PID, inspect
+the process with that matching ID and attach the selected parent. Next,
+put the process, settings and connection events in order. Pin only facts
+that the EDR records directly observed. The content of a connection is
+unknown when the source recorded no content.
+
+05 | CONTAIN WITH PERMISSION
+Read the response playbook. Route the evidence and business impact to the
+person who can approve isolation. In the next task IR-42 supplies that
+approval for one laptop. Apply it and test both the work and management
+routes. In the recovery task find the responder's checks and the lead's
+release approval before restoring normal access.
+
+06 | HARDEN WITHOUT BREAKING WORK
+Compare each approved value against the actual value. For CH-26, read the
+dependency card. The switches edit a proposed configuration. Try turning
+off Assist Bridge and testing to see what that would do to attended support.
+Restore required settings, turn off only the unneeded service, and run
+Test proposed settings again. Choose Apply CH-26 and file once the preview
+matches the approval. Finally choose Alex's daily role and the separate
+route that Workplace IT uses for installations.
+
+07 | PLAN THE RIGHT PATCH
+Match the fictional advisory to the installed application and version.
+Read Alex's calendar and CH-40 to choose the authorised maintenance slot
+and change owner. Pin the required pilot test and recovery preparation.
+
+08 | RUN THE PILOT
+Select an approved test laptop with the same required apps. Install the
+pilot package, test sign-in and try saving the dummy customer record.
+Read the final receipt carefully. A failed required save keeps production
+on hold. On the retest task check the exact corrected bundle, workflow
+result and release approval before recommending the production change.
+
+09 | VERIFY AND HAND BACK
+Compare the browser installed on disk with the one currently running.
+Only proceed with the restart after Alex's save-work confirmation appears.
+Restart the browser, read the new running build, and test sign-in and save.
+Use the verification receipt and incident owner for the handover. Write
+a sentence of at least eight words identifying the actual device and the
+verified result. Your instructor reviews what the note says.
+
+FINISH
+After signing the last result choose Finish shift, enter your name and
+download your certificate (PNG). Download service report (TXT) saves your
+case receipts and written note. Keep both files for class. Browser storage
+saves your work locally when available. Use the same browser profile and
+site address to return to your shift.
